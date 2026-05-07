@@ -1,1 +1,744 @@
-﻿{"actions":[]}
+{
+    "actions": [
+        {
+            "COMMAND": null,
+            "RESPONSE": null
+        },
+        {
+            "COMMAND": "[1778171165.003][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [ \"--remote-allow-origins=*\" ],\n            \"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\",\n            \"driver\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
+            "RESPONSE": "[1778171166.521][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"147.0.7727.138\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"147.0.7727.117 (474cc805edd6b22006509896c910f6b6da2427ad-refs/branch-heads/7727_111@{#4})\",\n         \"userDataDir\": \"C:\\\\Users\\\\Sweety\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir11492_1136552390\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:55316\"\n      },\n      \"goog:processID\": 6768,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"ddc07aa25746644fc0c823fe9762c37e\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171166.890][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND MaximizeWindow {\n}\n",
+            "RESPONSE": "[1778171167.019][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE MaximizeWindow {\n   \"height\": 832,\n   \"width\": 1552,\n   \"x\": -7,\n   \"y\": -7\n}\n"
+        },
+        {
+            "COMMAND": "[1778171167.198][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
+            "RESPONSE": "[1778171177.715][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE Navigate\n"
+        },
+        {
+            "COMMAND": "[1778171177.723][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//button[contains(text(),'x') or contains(text(),'X')]\"\n}\n",
+            "RESPONSE": "[1778171177.781][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElements [  ]\n"
+        },
+        {
+            "COMMAND": "[1778171177.793][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//button[contains(@class,'_2KpZ6l')]\"\n}\n",
+            "RESPONSE": "[1778171177.824][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElements [  ]\n"
+        },
+        {
+            "COMMAND": "[1778171177.832][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//*[contains(text(),'Not Now')]\"\n}\n",
+            "RESPONSE": "[1778171177.867][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2720261FC9381D5BE0FCBC13052353C3.e.92\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171178.097][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1778171178.153][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2720261FC9381D5BE0FCBC13052353C3.e.86\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171178.191][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND IsElementEnabled {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2720261FC9381D5BE0FCBC13052353C3.e.86\"\n}\n",
+            "RESPONSE": "[1778171178.206][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1778171178.214][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND ClearElement {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2720261FC9381D5BE0FCBC13052353C3.e.86\"\n}\n",
+            "RESPONSE": "[1778171178.271][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE ClearElement\n"
+        },
+        {
+            "COMMAND": "[1778171178.280][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND TypeElement {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2720261FC9381D5BE0FCBC13052353C3.e.86\",\n   \"text\": \"Washing Machine\",\n   \"value\": [ \"W\", \"a\", \"s\", \"h\", \"i\", \"n\", \"g\", \" \", \"M\", \"a\", \"c\", \"h\", \"i\", \"n\", \"e\" ]\n}\n",
+            "RESPONSE": "[1778171178.647][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1778171178.706][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND TypeElement {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2720261FC9381D5BE0FCBC13052353C3.e.86\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
+            "RESPONSE": "[1778171182.366][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1778171182.398][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"tag name\",\n   \"value\": \"body\"\n}\n",
+            "RESPONSE": "[1778171182.425][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.397\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171182.432][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@data-id]\"\n}\n",
+            "RESPONSE": "[1778171182.443][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.398\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171182.451][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//*[normalize-space()='Popularity']\"\n}\n",
+            "RESPONSE": "[1778171182.469][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.399\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171182.498][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND IsElementEnabled {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.399\"\n}\n",
+            "RESPONSE": "[1778171182.510][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1778171182.525][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND ClickElement {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.399\"\n}\n",
+            "RESPONSE": "[1778171182.733][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1778171182.742][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"tag name\",\n   \"value\": \"body\"\n}\n",
+            "RESPONSE": "[1778171182.758][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.397\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171182.765][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@data-id]\"\n}\n",
+            "RESPONSE": "[1778171182.786][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.398\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171182.795][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"tag name\",\n   \"value\": \"body\"\n}\n",
+            "RESPONSE": "[1778171182.817][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.397\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171182.823][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.397\"\n}\n",
+            "RESPONSE": "[1778171183.027][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Explore Plus\\nLogin\\nBecome a Seller\\nMore\\nCart\\nElectronics\\nTVs & Appliances\\nMen\\nWomen\\nBaby & Kids\\nHome & Furniture\\nSports, Books & More\\nFlights\\nOffer Zone\\nFilters\\nCATEGORIES\\nHome & Kitchen\\nHome Appli...\"\n"
+        },
+        {
+            "COMMAND": "[1778171183.061][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"tag name\",\n   \"value\": \"body\"\n}\n",
+            "RESPONSE": "[1778171183.076][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.397\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171183.103][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@data-id]\"\n}\n",
+            "RESPONSE": "[1778171183.117][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.398\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171183.121][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@data-id]\"\n}\n",
+            "RESPONSE": "[1778171183.136][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.398\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.401\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.402\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.403\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.404\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.405\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.406\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.407\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.408\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.409\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.410\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.411\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.412\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.413\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.414\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.415\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.416\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.417\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.418\"\n}, \"...\" ]\n"
+        },
+        {
+            "COMMAND": "[1778171183.142][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.398\"\n}\n",
+            "RESPONSE": "[1778171183.171][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Add to Compare\\nGodrej 9 kg with AI Tech Fully Automatic Front Load Washing Machine with In-built Heater White, Grey\\n4.2259 Ratings & 15 Reviews\\n1400 rpm Max Speed\\n5 Star Rating\\nWith In-Built Heater...\"\n"
+        },
+        {
+            "COMMAND": "[1778171183.180][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.401\"\n}\n",
+            "RESPONSE": "[1778171183.241][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.289][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.402\"\n}\n",
+            "RESPONSE": "[1778171183.306][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.313][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.403\"\n}\n",
+            "RESPONSE": "[1778171183.335][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.346][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.404\"\n}\n",
+            "RESPONSE": "[1778171183.360][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.372][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.405\"\n}\n",
+            "RESPONSE": "[1778171183.390][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.398][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.406\"\n}\n",
+            "RESPONSE": "[1778171183.414][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.420][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.407\"\n}\n",
+            "RESPONSE": "[1778171183.432][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.437][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.408\"\n}\n",
+            "RESPONSE": "[1778171183.448][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.453][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.409\"\n}\n",
+            "RESPONSE": "[1778171183.474][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Add to Compare\\nMOTOROLA 7.5 kg 5 star rating Midnight Series Semi Automatic Top Load Washing Machine Black\\n4.321,496 Ratings & 1,797 Reviews\\n1350 rpm Max Speed\\n5 Star Rating\\n2 Years Warranty on Pro...\"\n"
+        },
+        {
+            "COMMAND": "[1778171183.478][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.410\"\n}\n",
+            "RESPONSE": "[1778171183.489][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.493][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.411\"\n}\n",
+            "RESPONSE": "[1778171183.502][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.509][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.412\"\n}\n",
+            "RESPONSE": "[1778171183.518][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.524][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.413\"\n}\n",
+            "RESPONSE": "[1778171183.538][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.543][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.414\"\n}\n",
+            "RESPONSE": "[1778171183.552][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.556][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.415\"\n}\n",
+            "RESPONSE": "[1778171183.566][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.571][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.416\"\n}\n",
+            "RESPONSE": "[1778171183.581][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.585][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.417\"\n}\n",
+            "RESPONSE": "[1778171183.595][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.601][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.418\"\n}\n",
+            "RESPONSE": "[1778171183.611][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.617][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.419\"\n}\n",
+            "RESPONSE": "[1778171183.626][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.632][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.420\"\n}\n",
+            "RESPONSE": "[1778171183.644][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.650][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.421\"\n}\n",
+            "RESPONSE": "[1778171183.658][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.662][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.422\"\n}\n",
+            "RESPONSE": "[1778171183.670][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.678][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.B757DCA7A1DE6A6B6B50D28BC98937A5.e.423\"\n}\n",
+            "RESPONSE": "[1778171183.729][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText ERROR stale element reference: stale element not found in the current frame\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778171183.754][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
+            "RESPONSE": "[1778171185.380][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE Navigate\n"
+        },
+        {
+            "COMMAND": "[1778171185.385][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//button[contains(text(),'x') or contains(text(),'X')]\"\n}\n",
+            "RESPONSE": "[1778171185.419][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElements [  ]\n"
+        },
+        {
+            "COMMAND": "[1778171185.425][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//button[contains(@class,'_2KpZ6l')]\"\n}\n",
+            "RESPONSE": "[1778171185.461][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElements [  ]\n"
+        },
+        {
+            "COMMAND": "[1778171185.467][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//*[contains(text(),'Not Now')]\"\n}\n",
+            "RESPONSE": "[1778171185.622][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.4A8FEF25F66D1635BF9F6EDB2B522421.e.551\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171185.672][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1778171185.684][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.4A8FEF25F66D1635BF9F6EDB2B522421.e.534\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171185.703][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND IsElementEnabled {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.4A8FEF25F66D1635BF9F6EDB2B522421.e.534\"\n}\n",
+            "RESPONSE": "[1778171185.715][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1778171185.721][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND ClearElement {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.4A8FEF25F66D1635BF9F6EDB2B522421.e.534\"\n}\n",
+            "RESPONSE": "[1778171185.760][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE ClearElement\n"
+        },
+        {
+            "COMMAND": "[1778171185.767][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND TypeElement {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.4A8FEF25F66D1635BF9F6EDB2B522421.e.534\",\n   \"text\": \"iPhone\",\n   \"value\": [ \"i\", \"P\", \"h\", \"o\", \"n\", \"e\" ]\n}\n",
+            "RESPONSE": "[1778171185.908][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1778171185.919][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND TypeElement {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.4A8FEF25F66D1635BF9F6EDB2B522421.e.534\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
+            "RESPONSE": "[1778171187.637][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1778171187.643][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"tag name\",\n   \"value\": \"body\"\n}\n",
+            "RESPONSE": "[1778171187.670][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.835\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171187.705][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@data-id]\"\n}\n",
+            "RESPONSE": "[1778171187.718][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.836\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171187.725][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"tag name\",\n   \"value\": \"body\"\n}\n",
+            "RESPONSE": "[1778171187.742][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.835\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171187.749][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@data-id]\"\n}\n",
+            "RESPONSE": "[1778171187.766][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.836\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171187.770][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@data-id]\"\n}\n",
+            "RESPONSE": "[1778171187.787][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.836\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.837\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.838\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.839\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.840\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.841\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.842\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.843\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.844\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.845\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.846\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.847\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.848\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.849\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.850\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.851\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.852\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.853\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.854\"\n}, \"...\" ]\n"
+        },
+        {
+            "COMMAND": "[1778171187.793][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.836\"\n}\n",
+            "RESPONSE": "[1778171187.834][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Bestseller\\nComing Soon\\nAdd to Compare\\nApple iPhone 17 (Black, 256 GB)\\n4.69,611 Ratings & 575 Reviews\\n256 GB ROM\\n16.0 cm (6.3 inch) Super Retina XDR Display\\n48MP + 48MP | 18MP Front Camera\\nA19 Chip,...\"\n"
+        },
+        {
+            "COMMAND": "[1778171187.855][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.837\"\n}\n",
+            "RESPONSE": "[1778171187.880][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Bestseller\\nComing Soon\\nAdd to Compare\\nApple iPhone 16 (Black, 128 GB)\\n4.61,92,398 Ratings & 6,752 Reviews\\n128 GB ROM\\n15.49 cm (6.1 inch) Super Retina XDR Display\\n48MP + 12MP | 12MP Front Camera\\nA18...\"\n"
+        },
+        {
+            "COMMAND": "[1778171187.886][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.838\"\n}\n",
+            "RESPONSE": "[1778171187.907][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 16 (Ultramarine, 128 GB)\\n4.61,92,398 Ratings & 6,752 Reviews\\n128 GB ROM\\n15.49 cm (6.1 inch) Super Retina XDR Display\\n48MP + 12MP | 12MP Front Camera\\nA18 Chip...\"\n"
+        },
+        {
+            "COMMAND": "[1778171187.914][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.839\"\n}\n",
+            "RESPONSE": "[1778171187.938][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Add to Compare\\nApple iPhone 17e (Black, 256 GB)\\n4.6103 Ratings & 8 Reviews\\n256 GB ROM\\n15.49 cm (6.1 inch) Super Retina XDR Display\\n48MP Rear Camera | A19 chip, 6 Core\\n1 year warranty for phone and ...\"\n"
+        },
+        {
+            "COMMAND": "[1778171187.943][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.840\"\n}\n",
+            "RESPONSE": "[1778171187.967][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 16 (Teal, 128 GB)\\n4.61,92,398 Ratings & 6,752 Reviews\\n128 GB ROM\\n15.49 cm (6.1 inch) Super Retina XDR Display\\n48MP + 12MP | 12MP Front Camera\\nA18 Chip, 6 Cor...\"\n"
+        },
+        {
+            "COMMAND": "[1778171187.972][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.841\"\n}\n",
+            "RESPONSE": "[1778171187.991][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Add to Compare\\nApple iPhone 16 Pro Max (Natural Titanium, 256 GB)\\n4.716,752 Ratings & 895 Reviews\\n256 GB ROM\\n17.53 cm (6.9 inch) Super Retina XDR Display\\n48MP + 48MP + 12MP | 12MP Front Camera\\nA18 ...\"\n"
+        },
+        {
+            "COMMAND": "[1778171187.997][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.842\"\n}\n",
+            "RESPONSE": "[1778171188.017][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 15 (Black, 128 GB)\\n4.62,45,103 Ratings & 9,191 Reviews\\n128 GB ROM\\n15.49 cm (6.1 inch) Super Retina XDR Display\\n48MP + 12MP | 12MP Front Camera\\nA16 Bionic Chi...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.025][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.843\"\n}\n",
+            "RESPONSE": "[1778171188.074][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 17 (Sage, 256 GB)\\n4.69,611 Ratings & 575 Reviews\\n256 GB ROM\\n16.0 cm (6.3 inch) Super Retina XDR Display\\n48MP + 48MP | 18MP Front Camera\\nA19 Chip, 6 Core Proc...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.096][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.844\"\n}\n",
+            "RESPONSE": "[1778171188.112][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 16 (Black, 256 GB)\\n4.61,92,398 Ratings & 6,752 Reviews\\n256 GB ROM\\n15.49 cm (6.1 inch) Super Retina XDR Display\\n48MP + 12MP | 12MP Front Camera\\nA18 Chip, 6 Co...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.118][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.845\"\n}\n",
+            "RESPONSE": "[1778171188.138][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 16 (Teal, 256 GB)\\n4.61,92,398 Ratings & 6,752 Reviews\\n256 GB ROM\\n15.49 cm (6.1 inch) Super Retina XDR Display\\n48MP + 12MP | 12MP Front Camera\\nA18 Chip, 6 Cor...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.141][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.846\"\n}\n",
+            "RESPONSE": "[1778171188.162][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 17 Pro (Silver, 256 GB)\\n4.61,152 Ratings & 89 Reviews\\n256 GB ROM\\n16.0 cm (6.3 inch) Super Retina XDR Display\\n48MP + 48MP + 48MP | 18MP Front Camera\\nA19 Chip,...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.168][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.847\"\n}\n",
+            "RESPONSE": "[1778171188.185][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 16 (White, 128 GB)\\n4.61,92,398 Ratings & 6,752 Reviews\\n128 GB ROM\\n15.49 cm (6.1 inch) Super Retina XDR Display\\n48MP + 12MP | 12MP Front Camera\\nA18 Chip, 6 Co...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.190][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.848\"\n}\n",
+            "RESPONSE": "[1778171188.206][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 13 (Starlight, 128 GB)\\n4.62,66,952 Ratings & 13,460 Reviews\\n128 GB ROM\\n15.49 cm (6.1 inch) Super Retina XDR Display\\n12MP + 12MP | 12MP Front Camera\\nA15 Bioni...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.209][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.849\"\n}\n",
+            "RESPONSE": "[1778171188.225][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 15 (Blue, 256 GB)\\n4.62,45,103 Ratings & 9,191 Reviews\\n256 GB ROM\\n15.49 cm (6.1 inch) Super Retina XDR Display\\n48MP + 12MP | 12MP Front Camera\\nA16 Bionic Chip...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.229][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.850\"\n}\n",
+            "RESPONSE": "[1778171188.252][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 17 (Mist Blue, 256 GB)\\n4.69,611 Ratings & 575 Reviews\\n256 GB ROM\\n16.0 cm (6.3 inch) Super Retina XDR Display\\n48MP + 48MP | 18MP Front Camera\\nA19 Chip, 6 Core...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.256][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.851\"\n}\n",
+            "RESPONSE": "[1778171188.275][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 17 (Lavender, 256 GB)\\n4.69,611 Ratings & 575 Reviews\\n256 GB ROM\\n16.0 cm (6.3 inch) Super Retina XDR Display\\n48MP + 48MP | 18MP Front Camera\\nA19 Chip, 6 Core ...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.281][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.852\"\n}\n",
+            "RESPONSE": "[1778171188.302][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 17 (White, 256 GB)\\n4.69,611 Ratings & 575 Reviews\\n256 GB ROM\\n16.0 cm (6.3 inch) Super Retina XDR Display\\n48MP + 48MP | 18MP Front Camera\\nA19 Chip, 6 Core Pro...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.306][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.853\"\n}\n",
+            "RESPONSE": "[1778171188.327][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Add to Compare\\nApple iPhone 16 Pro Max (Black Titanium, 256 GB)\\n4.716,752 Ratings & 895 Reviews\\n256 GB ROM\\n17.53 cm (6.9 inch) Super Retina XDR Display\\n48MP + 48MP + 12MP | 12MP Front Camera\\nA18 Pr...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.335][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.854\"\n}\n",
+            "RESPONSE": "[1778171188.361][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 16 (White, 256 GB)\\n4.61,92,398 Ratings & 6,752 Reviews\\n256 GB ROM\\n15.49 cm (6.1 inch) Super Retina XDR Display\\n48MP + 12MP | 12MP Front Camera\\nA18 Chip, 6 Co...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.369][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.855\"\n}\n",
+            "RESPONSE": "[1778171188.400][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 17 (Black, 512 GB)\\n4.69,611 Ratings & 575 Reviews\\n512 GB ROM\\n16.0 cm (6.3 inch) Super Retina XDR Display\\n48MP + 48MP | 18MP Front Camera\\nA19 Chip, 6 Core Pro...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.405][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.856\"\n}\n",
+            "RESPONSE": "[1778171188.423][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 13 (Blue, 128 GB)\\n4.62,66,952 Ratings & 13,460 Reviews\\n128 GB ROM\\n15.49 cm (6.1 inch) Super Retina XDR Display\\n12MP + 12MP | 12MP Front Camera\\nA15 Bionic Chi...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.427][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.857\"\n}\n",
+            "RESPONSE": "[1778171188.448][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Add to Compare\\nApple iPhone 16 Plus (White, 256 GB)\\n4.63,979 Ratings & 238 Reviews\\n256 GB ROM\\n17.02 cm (6.7 inch) Super Retina XDR Display\\n48MP + 12MP | 12MP Front Camera\\nA18 Chip, 6 Core Processor...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.451][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.858\"\n}\n",
+            "RESPONSE": "[1778171188.468][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Add to Compare\\nApple iPhone 16 Plus (Black, 128 GB)\\n4.63,979 Ratings & 238 Reviews\\n128 GB ROM\\n17.02 cm (6.7 inch) Super Retina XDR Display\\n48MP + 12MP | 12MP Front Camera\\nA18 Chip, 6 Core Processor...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.471][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.3FBA8ED41384D6274FE8A4A6C0A8FDF7.e.859\"\n}\n",
+            "RESPONSE": "[1778171188.489][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Coming Soon\\nAdd to Compare\\nApple iPhone 16 (Pink, 128 GB)\\n4.61,92,398 Ratings & 6,752 Reviews\\n128 GB ROM\\n15.49 cm (6.1 inch) Super Retina XDR Display\\n48MP + 12MP | 12MP Front Camera\\nA18 Chip, 6 Cor...\"\n"
+        },
+        {
+            "COMMAND": "[1778171188.494][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
+            "RESPONSE": "[1778171190.011][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE Navigate\n"
+        },
+        {
+            "COMMAND": "[1778171190.015][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//button[contains(text(),'x') or contains(text(),'X')]\"\n}\n",
+            "RESPONSE": "[1778171190.048][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElements [  ]\n"
+        },
+        {
+            "COMMAND": "[1778171190.052][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//button[contains(@class,'_2KpZ6l')]\"\n}\n",
+            "RESPONSE": "[1778171190.081][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElements [  ]\n"
+        },
+        {
+            "COMMAND": "[1778171190.087][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//*[contains(text(),'Not Now')]\"\n}\n",
+            "RESPONSE": "[1778171190.120][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.671B24192B507631A42246E5304AEA5F.e.948\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171190.305][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1778171190.384][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.671B24192B507631A42246E5304AEA5F.e.946\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171190.423][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND IsElementEnabled {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.671B24192B507631A42246E5304AEA5F.e.946\"\n}\n",
+            "RESPONSE": "[1778171190.437][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1778171190.441][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND ClearElement {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.671B24192B507631A42246E5304AEA5F.e.946\"\n}\n",
+            "RESPONSE": "[1778171190.476][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE ClearElement\n"
+        },
+        {
+            "COMMAND": "[1778171190.485][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND TypeElement {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.671B24192B507631A42246E5304AEA5F.e.946\",\n   \"text\": \"Coffee Mug\",\n   \"value\": [ \"C\", \"o\", \"f\", \"f\", \"e\", \"e\", \" \", \"M\", \"u\", \"g\" ]\n}\n",
+            "RESPONSE": "[1778171190.622][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1778171190.626][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND TypeElement {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.671B24192B507631A42246E5304AEA5F.e.946\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
+            "RESPONSE": "[1778171193.546][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1778171193.557][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"tag name\",\n   \"value\": \"body\"\n}\n",
+            "RESPONSE": "[1778171193.602][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1173\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171193.605][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@data-id]\"\n}\n",
+            "RESPONSE": "[1778171193.620][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1174\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171193.624][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//*[contains(normalize-space(),'4') and contains(normalize-space(),'above')]\"\n}\n",
+            "RESPONSE": "[1778171193.641][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1175\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1173\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1176\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1177\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1178\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1179\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1180\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1181\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1182\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1183\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1184\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1185\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1186\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1187\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1188\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1189\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1190\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171193.649][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND ClickElement {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1175\"\n}\n",
+            "RESPONSE": "[1778171193.831][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1778171193.838][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"tag name\",\n   \"value\": \"body\"\n}\n",
+            "RESPONSE": "[1778171193.853][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1173\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171193.858][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@data-id]\"\n}\n",
+            "RESPONSE": "[1778171193.887][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1174\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171193.897][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"tag name\",\n   \"value\": \"body\"\n}\n",
+            "RESPONSE": "[1778171193.934][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1173\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171193.939][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@data-id]\"\n}\n",
+            "RESPONSE": "[1778171193.954][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1174\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778171193.957][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@data-id]\"\n}\n",
+            "RESPONSE": "[1778171193.991][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1174\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1191\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1192\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1193\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1194\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1195\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1196\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1197\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1198\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1199\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1200\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1201\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1202\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1203\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1204\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1205\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1206\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1207\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1208\"\n}, \"...\" ]\n"
+        },
+        {
+            "COMMAND": "[1778171194.000][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1174\"\n}\n",
+            "RESPONSE": "[1778171194.054][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Jaypee Plus Cupshup Coffee with Steel Lid Plastic Cover...\\n400 ml\\n4.1(1,698)\\n\u00e2\u201a\u00b9225\u00e2\u201a\u00b936037% off\\nEarly Bird Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171194.062][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1174\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171194.123][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1079\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1080\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1078\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171194.158][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1191\"\n}\n",
+            "RESPONSE": "[1778171194.199][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"CHERISHCHEST INSULATED COFFEE MUG 300 ML Plastic, Stain...\\n300 ml\\n\u00e2\u201a\u00b9160\u00e2\u201a\u00b924935% off\"\n"
+        },
+        {
+            "COMMAND": "[1778171194.204][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1191\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171194.219][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1081\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171194.246][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1192\"\n}\n",
+            "RESPONSE": "[1778171194.276][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"RATEDCART Glass Tumbler with Silicone Straw and Lid 450...\\n450 ml\\n4.1(1,197)\\n\u00e2\u201a\u00b9147\u00e2\u201a\u00b955073% off\\nOnly few left\"\n"
+        },
+        {
+            "COMMAND": "[1778171194.282][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1192\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171194.298][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1082\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1083\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171194.321][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1193\"\n}\n",
+            "RESPONSE": "[1778171194.355][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Bestseller\\nWallsenterprise Wooden Lid Mojito Tea Glass Can with St...\\n540 ml\\n4.2(1,944)\\n\u00e2\u201a\u00b9134\u00e2\u201a\u00b949973% off\\nOnly few left\"\n"
+        },
+        {
+            "COMMAND": "[1778171194.360][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1193\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171194.371][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1085\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1086\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1084\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171194.389][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1194\"\n}\n",
+            "RESPONSE": "[1778171194.419][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"PrintingZone Rohit Sharma mug Mumbai India mug MI Rohit...\\n350 ml\\n4.5(324)\\n\u00e2\u201a\u00b9162\u00e2\u201a\u00b949967% off\\nEarly Bird Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171194.423][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1194\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171194.433][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1088\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1089\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1087\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171194.461][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1195\"\n}\n",
+            "RESPONSE": "[1778171194.472][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Trueware Frost Unbreakable Tea Coffee Double Wall Insul...\\n350 ml, Pack of 2\\n4.3(1,671)\\n\u00e2\u201a\u00b9327\u00e2\u201a\u00b936610% off\\nEarly Bird Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171194.476][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1195\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171194.484][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1091\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1092\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1090\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171194.502][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1196\"\n}\n",
+            "RESPONSE": "[1778171194.517][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"OFFYX Stainless Steel Tea Cup Stainless Steel Coffee wi...\\n300 ml\\n4.3(5,854)\\n\u00e2\u201a\u00b9177\u00e2\u201a\u00b959970% off\\nEarly Bird Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171194.520][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1196\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171194.531][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1094\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1095\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1093\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171194.550][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1197\"\n}\n",
+            "RESPONSE": "[1778171194.562][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"GB Craft Yellow colour mug/ ceramic mug/ coffee mug/ te...\\n300 ml, Pack of 2\\n\u00e2\u201a\u00b9262\u00e2\u201a\u00b959956% off\\nOnly few left\"\n"
+        },
+        {
+            "COMMAND": "[1778171194.567][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1197\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171194.576][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1097\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1096\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171194.591][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1198\"\n}\n",
+            "RESPONSE": "[1778171194.607][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"MMTSWorld Reusable Glass Travel Sipper Tumbler with Str...\\n400 ml\\n4.2(4,888)\\n\u00e2\u201a\u00b9146\u00e2\u201a\u00b989983% off\\nEarly Bird Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171194.615][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1198\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171194.627][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1099\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1100\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1098\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171194.646][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1199\"\n}\n",
+            "RESPONSE": "[1778171194.663][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"OFFYX Stainless Steel Tea Cup Stainless Steel Coffee wi...\\n300 ml\\n4.2(1,808)\\n\u00e2\u201a\u00b9120\u00e2\u201a\u00b939969% off\\nEarly Bird Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171194.668][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1199\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171194.679][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1102\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1103\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1101\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171194.701][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1200\"\n}\n",
+            "RESPONSE": "[1778171194.715][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Onetree INC_106 Stainless Steel, Plastic Coffee Mug\\n350 ml\\n\u00e2\u201a\u00b9177\u00e2\u201a\u00b939955% off\"\n"
+        },
+        {
+            "COMMAND": "[1778171194.719][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1200\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171194.737][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1104\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171194.763][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1201\"\n}\n",
+            "RESPONSE": "[1778171194.782][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Glassella 450 ml Insulated Stainless Steel Coffee with ...\\n450 ml\\n\u00e2\u201a\u00b9159\u00e2\u201a\u00b979980% off\"\n"
+        },
+        {
+            "COMMAND": "[1778171194.785][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1201\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171194.817][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1105\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171194.861][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1202\"\n}\n",
+            "RESPONSE": "[1778171194.876][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Currently unavailable\\nNovo Insulated Coffee Travel with Leakproof Lid, Therma...\\n500 ml\\n4(107)\\nPrice: Not Available\"\n"
+        },
+        {
+            "COMMAND": "[1778171194.882][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1202\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171194.890][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1106\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1107\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171194.903][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1203\"\n}\n",
+            "RESPONSE": "[1778171194.919][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"IGRIS TRADER Pink Bow Ceramic Coffee Cute Aesthetic Tea...\\n350 ml\\n\u00e2\u201a\u00b9239\u00e2\u201a\u00b959960% off\\nOnly few left\"\n"
+        },
+        {
+            "COMMAND": "[1778171194.923][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1203\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171194.940][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1108\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171194.958][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1204\"\n}\n",
+            "RESPONSE": "[1778171194.995][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"DULI Coffee 250 ml Set of 2 Large Sized Hand Painted Co...\\n250 ml, Pack of 2\\n4.3(445)\\n\u00e2\u201a\u00b9186\u00e2\u201a\u00b999981% off\\nEarly Bird Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.000][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1204\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.009][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1110\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1111\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1109\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.026][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1205\"\n}\n",
+            "RESPONSE": "[1778171195.049][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"OGGN KT-011 Ceramic Coffee Mug\\n300 ml\\n4.6(60)\\n\u00e2\u201a\u00b9160\u00e2\u201a\u00b979979% off\\nEarly Bird Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.053][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1205\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.069][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1112\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1113\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.088][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1206\"\n}\n",
+            "RESPONSE": "[1778171195.105][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Snapple Hot Cocoa Insulated Triple Layer Stainless Stee...\\n300 ml\\n3.7(15)\\n\u00e2\u201a\u00b9524\u00e2\u201a\u00b989941% off\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.111][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1206\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.122][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1114\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1115\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.145][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1207\"\n}\n",
+            "RESPONSE": "[1778171195.168][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Shubham designer gallery Bubu and dudu 03 Ceramic Coffe...\\n300 ml\\n4.5(71)\\n\u00e2\u201a\u00b9154\u00e2\u201a\u00b959974% off\\nEarly Bird Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.171][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1207\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.179][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1117\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1118\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1116\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.193][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1208\"\n}\n",
+            "RESPONSE": "[1778171195.216][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"IGRIS TRADER Strawberry Ceramic Coffee Cute Aesthetic T...\\n300 ml\\n\u00e2\u201a\u00b9266\u00e2\u201a\u00b969961% off\\nOnly few left\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.220][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1208\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.230][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1119\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.244][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1209\"\n}\n",
+            "RESPONSE": "[1778171195.257][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"MMTSWorld Glass Drinking Coffee Cup Sipper Glass with S...\\n350 ml\\n4.3(285)\\n\u00e2\u201a\u00b9198\u00e2\u201a\u00b979975% off\\nHot Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.260][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1209\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.275][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1121\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1122\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1120\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.292][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1210\"\n}\n",
+            "RESPONSE": "[1778171195.306][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Vasukie 1200 ML Stainless Steel Tumbler with Handle and...\\n1200 ml\\n4.4(14)\\n\u00e2\u201a\u00b9790\u00e2\u201a\u00b91,89958% off\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.310][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1210\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.318][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1123\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1124\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.332][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1211\"\n}\n",
+            "RESPONSE": "[1778171195.353][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Hawer Customized White Ceramic Coffee Mug\\n350 ml\\n\u00e2\u201a\u00b9412\u00e2\u201a\u00b955025% off\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.357][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1211\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.367][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1125\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.383][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1212\"\n}\n",
+            "RESPONSE": "[1778171195.397][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"rich mart Self Stirring Electric Automatic Mixing Coffe...\\n400 ml\\n4.1(2,311)\\n\u00e2\u201a\u00b9298\u00e2\u201a\u00b91,99985% off\\nOnly few left\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.401][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1212\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.410][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1126\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1127\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.423][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1213\"\n}\n",
+            "RESPONSE": "[1778171195.436][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"DULI Ceramic Coffee 250 ml Set of 2 Large Sized Hand Pa...\\n250 ml, Pack of 2\\n4.3(210)\\n\u00e2\u201a\u00b9186\u00e2\u201a\u00b999981% off\\nHot Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.439][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1213\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.448][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1129\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1130\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1128\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.460][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1214\"\n}\n",
+            "RESPONSE": "[1778171195.476][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"YUMWARE Snoopy_Brown Plastic, Stainless Steel Coffee Mu...\\n350 ml\\n4.3(840)\\n\u00e2\u201a\u00b9155\u00e2\u201a\u00b949968% off\\nOnly few left\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.480][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1214\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.489][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1132\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1133\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1131\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.507][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1215\"\n}\n",
+            "RESPONSE": "[1778171195.526][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"ZORI Golden Marble Ceramic Coffees for Daily Use Microw...\\n330 ml\\n4.4(106)\\n\u00e2\u201a\u00b9144\u00e2\u201a\u00b949971% off\\nEarly Bird Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.532][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1215\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.543][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1135\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1136\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1134\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.565][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1216\"\n}\n",
+            "RESPONSE": "[1778171195.577][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Thestoryofcrockery Botanical Floral Premium Ceramic Cof...\\n300 ml\\n\u00e2\u201a\u00b9196\u00e2\u201a\u00b969971% off\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.582][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1216\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.594][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1137\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.614][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1217\"\n}\n",
+            "RESPONSE": "[1778171195.630][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Cuppanord Vacuum Travel Coffee Digital Display|Hot &Col...\\n460 ml\\n\u00e2\u201a\u00b9411\u00e2\u201a\u00b999958% off\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.635][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1217\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.648][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1139\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1138\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.764][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1218\"\n}\n",
+            "RESPONSE": "[1778171195.792][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"The Twelve Moons CEO of Laughing at Dumb Stuff Funny Ce...\\n330 ml\\n\u00e2\u201a\u00b9299\u00e2\u201a\u00b945033% off\\nOnly few left\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.798][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1218\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.809][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1140\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.825][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1219\"\n}\n",
+            "RESPONSE": "[1778171195.840][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Worldwise Fancy Stainless Steel With Smart Temperature ...\\n420 ml\\n4.2(279)\\n\u00e2\u201a\u00b9298\u00e2\u201a\u00b91,49980% off\\nHot Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.846][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1219\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.853][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1142\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1143\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1141\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.872][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1220\"\n}\n",
+            "RESPONSE": "[1778171195.889][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"StyleStencil Coffee Ceramic Coffee Mug\\n300 ml\\n\u00e2\u201a\u00b9137\u00e2\u201a\u00b929954% off\\nEarly Bird Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.894][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1220\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.904][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1144\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.916][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1221\"\n}\n",
+            "RESPONSE": "[1778171195.929][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Vasukie Couple Coffee Set | His & Her Ceramics Ceramic ...\\n420 ml, Pack of 2\\n\u00e2\u201a\u00b9781\u00e2\u201a\u00b91,89958% off\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.934][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1221\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.949][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1145\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171195.960][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1222\"\n}\n",
+            "RESPONSE": "[1778171195.972][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"ZORI Premium Quality Gloss Finished Ceramic Coffee - 1 ...\\n330 ml\\n4.4(207)\\n\u00e2\u201a\u00b9156\u00e2\u201a\u00b939960% off\\nEarly Bird Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171195.975][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1222\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171195.990][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1146\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1147\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171196.009][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1223\"\n}\n",
+            "RESPONSE": "[1778171196.024][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"craft maniacs GOJO SATORU GANGSTA LOOK PRINTED 330 ML B...\\n330 ml\\n4.3(246)\\n\u00e2\u201a\u00b9149\u00e2\u201a\u00b959975% off\\nOnly few left\"\n"
+        },
+        {
+            "COMMAND": "[1778171196.029][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1223\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171196.047][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1149\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1150\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1148\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171196.075][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1224\"\n}\n",
+            "RESPONSE": "[1778171196.090][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"lalita Mug Ceramic Coffee Mug\\n225 ml\\n\u00e2\u201a\u00b9329\u00e2\u201a\u00b939917% off\\nOnly 5 left\"\n"
+        },
+        {
+            "COMMAND": "[1778171196.093][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1224\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171196.106][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1151\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171196.132][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1225\"\n}\n",
+            "RESPONSE": "[1778171196.155][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"Replix Anime Printed Coffee Naruto Itachi 13 Ceramic Cu...\\n350 ml\\n4.2(98)\\n\u00e2\u201a\u00b9118\u00e2\u201a\u00b969983% off\\nHot Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171196.158][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1225\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171196.165][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1153\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1154\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1152\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171196.178][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1226\"\n}\n",
+            "RESPONSE": "[1778171196.189][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"NITYA Stainless Steel Coffee Cup with Insulated Vacuum ...\\n460 ml\\n\u00e2\u201a\u00b9622\u00e2\u201a\u00b91,39955% off\"\n"
+        },
+        {
+            "COMMAND": "[1778171196.192][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1226\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171196.200][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1155\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171196.219][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1227\"\n}\n",
+            "RESPONSE": "[1778171196.249][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"HOUSE OF QUIRK 1200ML Custom Name Tumbler with Straw, L...\\n1200 ml\\n4.4(39)\\n\u00e2\u201a\u00b91,249\u00e2\u201a\u00b91,99937% off\"\n"
+        },
+        {
+            "COMMAND": "[1778171196.253][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1227\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171196.264][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1156\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1230\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171196.277][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1228\"\n}\n",
+            "RESPONSE": "[1778171196.291][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"THE CLICK INDIA Happy Anniversary Coffee Gift For Mom A...\\n310 ml, Pack of 2\\n4.4(117)\\n\u00e2\u201a\u00b9198\u00e2\u201a\u00b999980% off\\nEarly Bird Deal\"\n"
+        },
+        {
+            "COMMAND": "[1778171196.294][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1228\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171196.305][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1157\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1231\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1232\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171196.323][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND GetElementText {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1229\"\n}\n",
+            "RESPONSE": "[1778171196.337][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE GetElementText \"The Modern Gallery Newcafe red logo coffee mug Ceramic ...\\n350 ml\\n4(489)\\n\u00e2\u201a\u00b9128\u00e2\u201a\u00b998687% off\\nOnly few left\"\n"
+        },
+        {
+            "COMMAND": "[1778171196.341][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND FindChildElements {\n   \"id\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1229\",\n   \"using\": \"tag name\",\n   \"value\": \"img\"\n}\n",
+            "RESPONSE": "[1778171196.353][INFO]: [ddc07aa25746644fc0c823fe9762c37e] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1158\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.CEFBA113DA6BE065A064278C538F4684.d.2EAADE5CB9A1C4F353139BE2A7A308A0.e.1233\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1778171196.374][INFO]: [ddc07aa25746644fc0c823fe9762c37e] COMMAND CloseWindow {\n}\n",
+            "RESPONSE": null
+        }
+    ]
+}
